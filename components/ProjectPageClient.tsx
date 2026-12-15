@@ -239,6 +239,7 @@ function PageShell({
 }
 
 export default function ProjectPageClient({ project, prev, next }: { project: Project; prev: Project | null; next: Project | null }) {
+  const [overviewOpen, setOverviewOpen] = useState(false)
   const html = v25Html[project.slug]
 
   // ── V25 layout: render extracted HTML with scoped CSS ──────────────
@@ -401,6 +402,31 @@ export default function ProjectPageClient({ project, prev, next }: { project: Pr
           ))}
         </div>
       </div>
+
+      {!project.slideImages && (
+        <div style={{ marginBottom: '14px' }}>
+          <button
+            type="button"
+            className="btn btn-primary"
+            aria-haspopup="dialog"
+            onClick={() => setOverviewOpen(true)}
+          >
+            Open presentation
+          </button>
+          {overviewOpen && (
+            <DocumentPreview
+              title={project.brand + ' · Project Overview'}
+              slides={[
+                { heading: project.brand, text: project.outcomeTitle, detail: project.year },
+                { heading: 'Challenge', text: project.problem },
+                { heading: 'Approach', text: project.whatIDid, detail: project.stack.join(' · ') },
+                { heading: project.honesty === 'PROJECTED' && project.tag !== 'tool' ? 'Proposed Outcome' : 'Project Deliverable', text: project.result },
+              ]}
+              onClose={() => setOverviewOpen(false)}
+            />
+          )}
+        </div>
+      )}
 
       {/* Content — slides/live app pinned to the right, like the v25 project breakdowns (Newdia, British Airways, Airbnb) */}
       {(project.slideImages || project.embedUrl) ? (
