@@ -1,32 +1,34 @@
 'use client'
-import { useEffect, useMemo, useRef } from 'react'
+
+import { useState, type MouseEvent } from 'react'
+import DocumentPreview from '@/components/DocumentPreview'
 import { highlightHtml } from '@/lib/highlight'
 
-export default function V25Section({ html }: { html: string }) {
-  const ref = useRef<HTMLDivElement>(null)
-  const highlighted = useMemo(() => highlightHtml(html), [html])
+type Preview = { title: string; images: string[]; pdfUrl: string }
 
-  // dangerouslySetInnerHTML never executes embedded <script> tags (a browser
-  // security quirk of setting innerHTML directly) — so any inline scripts in
-  // the raw HTML (e.g. the document-overlay click handlers) would silently
-  // never run, leaving onclick="..." calls throwing "not defined" errors.
-  // Re-create each <script> node so the browser actually executes it.
-  useEffect(() => {
-    if (!ref.current) return
-    const scripts = Array.from(ref.current.querySelectorAll('script'))
-    scripts.forEach((oldScript) => {
-      const newScript = document.createElement('script')
-      Array.from(oldScript.attributes).forEach((attr) => newScript.setAttribute(attr.name, attr.value))
-      newScript.text = oldScript.textContent || ''
-      oldScript.parentNode?.replaceChild(newScript, oldScript)
+export default function V25Section({ html }: { html: string }) {
+  const [preview, setPreview] = useState<Preview | null>(null)
+
+  function openPreview(event: MouseEvent<HTMLDivElement>) {
+    if (!(event.target instanceof Element)) return
+    const button = event.target.closest<HTMLButtonElement>('button[data-preview]')
+    if (!button) return
+
+    const { preview: directory, pages, pdf, title } = button.dataset
+    const images = Array.from({ length: Number(pages) }, (_, index) =>
+      '/pdfs/slides/' + directory + '/s-' + String(index + 1).padStart(2, '0') + '.jpg'
+    )
+    setPreview({
+      title: title || button.textContent?.trim() || 'Document preview',
+      images,
+      pdfUrl: '/pdfs/' + pdf,
     })
-  }, [html])
+  }
 
   return (
-    <div
-      ref={ref}
-      dangerouslySetInnerHTML={{ __html: highlighted }}
-      style={{ width: '100%' }}
-    />
+    <>
+      <div onClick={openPreview} dangerouslySetInnerHTML={{ __html: highlightHtml(html) }} style={{ width: '100%' }} />
+      {preview && <DocumentPreview {...preview} onClose={() => setPreview(null)} />}
+    </>
   )
 }

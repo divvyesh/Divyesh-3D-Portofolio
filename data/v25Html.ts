@@ -289,28 +289,28 @@ export const v25Html: Record<string, string> = {
       <!-- 20 Document Popup Buttons -->
       <div class="ba-block" style="grid-column: 1 / -1;">
         <div class="ba-bl nc-bl">20 Research &amp; Analysis Documents</div>
-        <p class="ba-p" style="margin-bottom:8px;">Click any document to open full-page preview.</p>
+        <p class="ba-p" style="margin-bottom:8px;">Select a document to preview it.</p>
         <div class="nc-doc-grid">
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Final_Presentation.pdf')">📊 Final Presentation</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Presentation.pdf')">📋 Client Presentation</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Internship_Proposal.pdf')">📝 Internship Proposal</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Brand_Mentions.pdf')">🔍 Brand Mentions Audit</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Consumer_Trends.pdf')">📈 Consumer Trends</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_IBIS_Report.pdf')">🏭 IBIS Industry Report</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Interview_Transcripts.pdf')">🎙️ Interview Transcripts</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Initial_Analysis.pdf')">🔬 Initial Analysis</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Mentions_Report.pdf')">📣 Mentions Report</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Observation_Research.pdf')">👁️ Observation Research</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Online_Shopping.pdf')">🛒 Online Shopping Funnel</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Creative_Brief.pdf')">🎨 Creative Brief</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Pledge_Dia_Sponsorship.pdf')">🎪 Pledge Dia Sponsorship</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Qualtrics_Survey.pdf')">📊 Qualtrics Survey</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Reflection_Letter.pdf')">✉️ Reflection Letter</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Reflection_Paper.pdf')">📄 Reflection Paper</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Social_Media_Trends.pdf')">📱 Social Media Trends</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Client_Data_Summary.pdf')">📦 Client Data Summary</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_Strategy_Framework.pdf')">🗺️ Strategy Framework</button>
-          <button class="nc-doc-btn" onclick="openDocOverlay('Newdia_25.pdf')">🌟 Main Slide Deck</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-final-presentation" data-pages="39" data-pdf="Newdia_Final_Presentation.pdf">📊 Final Presentation</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-presentation" data-pages="14" data-pdf="Newdia_Presentation.pdf">📋 Client Presentation</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-internship-proposal" data-pages="19" data-pdf="Newdia_Internship_Proposal.pdf">📝 Internship Proposal</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-brand-mentions" data-pages="11" data-pdf="Newdia_Brand_Mentions.pdf">🔍 Brand Mentions Audit</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-consumer-trends" data-pages="3" data-pdf="Newdia_Consumer_Trends.pdf">📈 Consumer Trends</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-i-b-i-s-report" data-pages="6" data-pdf="Newdia_IBIS_Report.pdf">🏭 IBIS Industry Report</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-interview-transcripts" data-pages="42" data-pdf="Newdia_Interview_Transcripts.pdf">🎙️ Interview Transcripts</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-initial-analysis" data-pages="14" data-pdf="Newdia_Initial_Analysis.pdf">🔬 Initial Analysis</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-mentions-report" data-pages="3" data-pdf="Newdia_Mentions_Report.pdf">📣 Mentions Report</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-observation-research" data-pages="6" data-pdf="Newdia_Observation_Research.pdf">👁️ Observation Research</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-online-shopping" data-pages="5" data-pdf="Newdia_Online_Shopping.pdf">🛒 Online Shopping Funnel</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-creative-brief" data-pages="18" data-pdf="Newdia_Creative_Brief.pdf">🎨 Creative Brief</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-pledge-dia-sponsorship" data-pages="4" data-pdf="Newdia_Pledge_Dia_Sponsorship.pdf">🎪 Pledge Dia Sponsorship</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-qualtrics-survey" data-pages="10" data-pdf="Newdia_Qualtrics_Survey.pdf">📊 Qualtrics Survey</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-reflection-letter" data-pages="8" data-pdf="Newdia_Reflection_Letter.pdf">✉️ Reflection Letter</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-reflection-paper" data-pages="7" data-pdf="Newdia_Reflection_Paper.pdf">📄 Reflection Paper</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-social-media-trends" data-pages="3" data-pdf="Newdia_Social_Media_Trends.pdf">📱 Social Media Trends</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-client-data-summary" data-pages="2" data-pdf="Newdia_Client_Data_Summary.pdf">📦 Client Data Summary</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia-strategy-framework" data-pages="13" data-pdf="Newdia_Strategy_Framework.pdf">🗺️ Strategy Framework</button>
+          <button class="nc-doc-btn" type="button" aria-haspopup="dialog" data-preview="newdia" data-pages="11" data-pdf="Newdia_25.pdf">🌟 Main Slide Deck</button>
         </div>
       </div>
 
@@ -320,6 +320,7 @@ export const v25Html: Record<string, string> = {
     <div class="ba-right">
 
       <!-- PDF Iframe -->
+      <button type="button" class="nc-doc-btn" aria-haspopup="dialog" data-preview="newdia" data-pages="11" data-pdf="Newdia_25.pdf" data-title="Project Presentation">Open presentation</button>
       <div class="ba-pdf-frame"><div class="ba-slide-scroll"><img class="ba-slide-img" src="/pdfs/slides/newdia/s-01.jpg" loading="eager" alt="Slide 1"><img class="ba-slide-img" src="/pdfs/slides/newdia/s-02.jpg" loading="lazy" alt="Slide 2"><img class="ba-slide-img" src="/pdfs/slides/newdia/s-03.jpg" loading="lazy" alt="Slide 3"><img class="ba-slide-img" src="/pdfs/slides/newdia/s-04.jpg" loading="lazy" alt="Slide 4"><img class="ba-slide-img" src="/pdfs/slides/newdia/s-05.jpg" loading="lazy" alt="Slide 5"><img class="ba-slide-img" src="/pdfs/slides/newdia/s-06.jpg" loading="lazy" alt="Slide 6"><img class="ba-slide-img" src="/pdfs/slides/newdia/s-07.jpg" loading="lazy" alt="Slide 7"><img class="ba-slide-img" src="/pdfs/slides/newdia/s-08.jpg" loading="lazy" alt="Slide 8"><img class="ba-slide-img" src="/pdfs/slides/newdia/s-09.jpg" loading="lazy" alt="Slide 9"><img class="ba-slide-img" src="/pdfs/slides/newdia/s-10.jpg" loading="lazy" alt="Slide 10"><img class="ba-slide-img" src="/pdfs/slides/newdia/s-11.jpg" loading="lazy" alt="Slide 11"></div></div>
       <p style="font-size:10px;color:var(--muted2);text-align:center;margin:0;">Swipe for slides · Click documents below for full-page view</p>
 
@@ -374,86 +375,6 @@ export const v25Html: Record<string, string> = {
 
   </div><!-- /ba-split -->
 
-  <!-- Document Overlay Modal -->
-  <div id="nc-doc-overlay" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(3,3,10,0.95);backdrop-filter:blur(10px);">
-    <button onclick="closeDocOverlay()" aria-label="Close" style="position:absolute;top:16px;right:24px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);color:#fff;width:40px;height:40px;border-radius:50%;font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:10001;line-height:1;">✕</button>
-    <div id="nc-doc-counter" style="position:absolute;top:24px;left:24px;color:#fff;font-family:monospace;font-size:12px;z-index:10001;letter-spacing:0.05em;"></div>
-    <div id="nc-doc-scroll" class="nc-doc-scroll" style="position:absolute;top:64px;left:0;right:0;bottom:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;"></div>
-    <button onclick="ncDocPrev()" aria-label="Previous page" style="position:absolute;top:50%;left:12px;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);background:rgba(6,7,13,0.75);color:#fff;font-size:22px;cursor:pointer;z-index:10001;display:flex;align-items:center;justify-content:center;">‹</button>
-    <button onclick="ncDocNext()" aria-label="Next page" style="position:absolute;top:50%;right:12px;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);background:rgba(6,7,13,0.75);color:#fff;font-size:22px;cursor:pointer;z-index:10001;display:flex;align-items:center;justify-content:center;">›</button>
-  </div>
-  <script>
-    var NC_DOCS = {
-      "Newdia_25.pdf": {"dir":"newdia","n":11},
-      "Newdia_Final_Presentation.pdf": {"dir":"newdia-final-presentation","n":39},
-      "Newdia_Presentation.pdf": {"dir":"newdia-presentation","n":14},
-      "Newdia_Internship_Proposal.pdf": {"dir":"newdia-internship-proposal","n":19},
-      "Newdia_Brand_Mentions.pdf": {"dir":"newdia-brand-mentions","n":11},
-      "Newdia_Consumer_Trends.pdf": {"dir":"newdia-consumer-trends","n":3},
-      "Newdia_IBIS_Report.pdf": {"dir":"newdia-i-b-i-s-report","n":6},
-      "Newdia_Interview_Transcripts.pdf": {"dir":"newdia-interview-transcripts","n":42},
-      "Newdia_Initial_Analysis.pdf": {"dir":"newdia-initial-analysis","n":14},
-      "Newdia_Mentions_Report.pdf": {"dir":"newdia-mentions-report","n":3},
-      "Newdia_Observation_Research.pdf": {"dir":"newdia-observation-research","n":6},
-      "Newdia_Online_Shopping.pdf": {"dir":"newdia-online-shopping","n":5},
-      "Newdia_Creative_Brief.pdf": {"dir":"newdia-creative-brief","n":18},
-      "Newdia_Pledge_Dia_Sponsorship.pdf": {"dir":"newdia-pledge-dia-sponsorship","n":4},
-      "Newdia_Qualtrics_Survey.pdf": {"dir":"newdia-qualtrics-survey","n":10},
-      "Newdia_Reflection_Letter.pdf": {"dir":"newdia-reflection-letter","n":8},
-      "Newdia_Reflection_Paper.pdf": {"dir":"newdia-reflection-paper","n":7},
-      "Newdia_Social_Media_Trends.pdf": {"dir":"newdia-social-media-trends","n":3},
-      "Newdia_Client_Data_Summary.pdf": {"dir":"newdia-client-data-summary","n":2},
-      "Newdia_Strategy_Framework.pdf": {"dir":"newdia-strategy-framework","n":13}
-    };
-    var ncCurrentDoc = null;
-    function ncPad(n) { return n < 10 ? '0' + n : '' + n; }
-    function openDocOverlay(filename) {
-      var doc = NC_DOCS[filename];
-      if (!doc) return;
-      ncCurrentDoc = doc;
-      var scroll = document.getElementById('nc-doc-scroll');
-      scroll.innerHTML = '';
-      for (var i = 1; i <= doc.n; i++) {
-        var img = document.createElement('img');
-        img.src = '/pdfs/slides/' + doc.dir + '/s-' + ncPad(i) + '.jpg';
-        img.loading = i === 1 ? 'eager' : 'lazy';
-        img.alt = filename + ' page ' + i;
-        img.style.cssText = 'flex:0 0 100%;width:100%;height:100%;object-fit:contain;background:#0b0b12;scroll-snap-align:start;scroll-snap-stop:always;user-select:none;';
-        scroll.appendChild(img);
-      }
-      scroll.scrollLeft = 0;
-      document.getElementById('nc-doc-overlay').style.display = 'block';
-      document.body.style.overflow = 'hidden';
-      ncUpdateCounter(1, doc.n);
-    }
-    function ncUpdateCounter(cur, total) {
-      document.getElementById('nc-doc-counter').textContent = cur + ' / ' + total;
-    }
-    function ncDocPrev() {
-      var s = document.getElementById('nc-doc-scroll');
-      s.scrollBy({ left: -s.clientWidth, behavior: 'smooth' });
-    }
-    function ncDocNext() {
-      var s = document.getElementById('nc-doc-scroll');
-      s.scrollBy({ left: s.clientWidth, behavior: 'smooth' });
-    }
-    (function () {
-      var s = document.getElementById('nc-doc-scroll');
-      if (!s) return;
-      s.addEventListener('scroll', function () {
-        if (!ncCurrentDoc || s.clientWidth === 0) return;
-        ncUpdateCounter(Math.round(s.scrollLeft / s.clientWidth) + 1, ncCurrentDoc.n);
-      });
-    })();
-    function closeDocOverlay() {
-      document.getElementById('nc-doc-overlay').style.display = 'none';
-      document.getElementById('nc-doc-scroll').innerHTML = '';
-      ncCurrentDoc = null;
-      document.body.style.overflow = '';
-    }
-    document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDocOverlay(); });
-  </script>
-  <style>.nc-doc-scroll::-webkit-scrollbar{display:none;}.nc-doc-scroll{scrollbar-width:none;}</style>
 
 
 <div style="text-align:center;margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,0.06);">
@@ -622,6 +543,7 @@ export const v25Html: Record<string, string> = {
 
     <!-- RIGHT: PDF + KPI + Impact + Tags -->
     <div class="ba-right">
+      <button type="button" class="nc-doc-btn" aria-haspopup="dialog" data-preview="ba" data-pages="17" data-pdf="British_Airways_PRESENTATION.pdf" data-title="Project Presentation">Open presentation</button>
       <div class="ba-pdf-frame"><div class="ba-slide-scroll"><img class="ba-slide-img" src="/pdfs/slides/ba/s-01.jpg" loading="eager" alt="Slide 1"><img class="ba-slide-img" src="/pdfs/slides/ba/s-02.jpg" loading="lazy" alt="Slide 2"><img class="ba-slide-img" src="/pdfs/slides/ba/s-03.jpg" loading="lazy" alt="Slide 3"><img class="ba-slide-img" src="/pdfs/slides/ba/s-04.jpg" loading="lazy" alt="Slide 4"><img class="ba-slide-img" src="/pdfs/slides/ba/s-05.jpg" loading="lazy" alt="Slide 5"><img class="ba-slide-img" src="/pdfs/slides/ba/s-06.jpg" loading="lazy" alt="Slide 6"><img class="ba-slide-img" src="/pdfs/slides/ba/s-07.jpg" loading="lazy" alt="Slide 7"><img class="ba-slide-img" src="/pdfs/slides/ba/s-08.jpg" loading="lazy" alt="Slide 8"><img class="ba-slide-img" src="/pdfs/slides/ba/s-09.jpg" loading="lazy" alt="Slide 9"><img class="ba-slide-img" src="/pdfs/slides/ba/s-10.jpg" loading="lazy" alt="Slide 10"><img class="ba-slide-img" src="/pdfs/slides/ba/s-11.jpg" loading="lazy" alt="Slide 11"><img class="ba-slide-img" src="/pdfs/slides/ba/s-12.jpg" loading="lazy" alt="Slide 12"><img class="ba-slide-img" src="/pdfs/slides/ba/s-13.jpg" loading="lazy" alt="Slide 13"><img class="ba-slide-img" src="/pdfs/slides/ba/s-14.jpg" loading="lazy" alt="Slide 14"><img class="ba-slide-img" src="/pdfs/slides/ba/s-15.jpg" loading="lazy" alt="Slide 15"><img class="ba-slide-img" src="/pdfs/slides/ba/s-16.jpg" loading="lazy" alt="Slide 16"><img class="ba-slide-img" src="/pdfs/slides/ba/s-17.jpg" loading="lazy" alt="Slide 17"></div></div>
       <div class="ba-pdf-hint">&#8596; &thinsp; swipe for slides &nbsp;·&nbsp; 17 slides</div>
 
@@ -927,6 +849,7 @@ export const v25Html: Record<string, string> = {
 
     <!-- RIGHT: PDF + KPI + Impact + Tags -->
     <div class="ba-right">
+      <button type="button" class="nc-doc-btn" aria-haspopup="dialog" data-preview="starbucks" data-pages="24" data-pdf="Starbucks_Research_Presentation.pdf" data-title="Project Presentation">Open presentation</button>
       <div class="ba-pdf-frame"><div class="ba-slide-scroll"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-01.jpg" loading="eager" alt="Slide 1"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-02.jpg" loading="lazy" alt="Slide 2"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-03.jpg" loading="lazy" alt="Slide 3"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-04.jpg" loading="lazy" alt="Slide 4"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-05.jpg" loading="lazy" alt="Slide 5"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-06.jpg" loading="lazy" alt="Slide 6"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-07.jpg" loading="lazy" alt="Slide 7"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-08.jpg" loading="lazy" alt="Slide 8"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-09.jpg" loading="lazy" alt="Slide 9"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-10.jpg" loading="lazy" alt="Slide 10"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-11.jpg" loading="lazy" alt="Slide 11"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-12.jpg" loading="lazy" alt="Slide 12"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-13.jpg" loading="lazy" alt="Slide 13"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-14.jpg" loading="lazy" alt="Slide 14"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-15.jpg" loading="lazy" alt="Slide 15"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-16.jpg" loading="lazy" alt="Slide 16"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-17.jpg" loading="lazy" alt="Slide 17"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-18.jpg" loading="lazy" alt="Slide 18"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-19.jpg" loading="lazy" alt="Slide 19"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-20.jpg" loading="lazy" alt="Slide 20"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-21.jpg" loading="lazy" alt="Slide 21"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-22.jpg" loading="lazy" alt="Slide 22"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-23.jpg" loading="lazy" alt="Slide 23"><img class="ba-slide-img" src="/pdfs/slides/starbucks/s-24.jpg" loading="lazy" alt="Slide 24"></div></div>
       <div class="ba-pdf-hint">&#8596; &thinsp; swipe for slides &nbsp;·&nbsp; Starbucks Capstone</div>
 
@@ -1217,6 +1140,7 @@ export const v25Html: Record<string, string> = {
 
     <!-- RIGHT: PDF + KPI + Impact + Tags -->
     <div class="ba-right">
+      <button type="button" class="nc-doc-btn" aria-haspopup="dialog" data-preview="airbnb" data-pages="17" data-pdf="Airbnb_Presentation.pdf" data-title="Project Presentation">Open presentation</button>
       <div class="ba-pdf-frame"><div class="ba-slide-scroll"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-01.jpg" loading="eager" alt="Slide 1"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-02.jpg" loading="lazy" alt="Slide 2"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-03.jpg" loading="lazy" alt="Slide 3"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-04.jpg" loading="lazy" alt="Slide 4"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-05.jpg" loading="lazy" alt="Slide 5"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-06.jpg" loading="lazy" alt="Slide 6"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-07.jpg" loading="lazy" alt="Slide 7"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-08.jpg" loading="lazy" alt="Slide 8"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-09.jpg" loading="lazy" alt="Slide 9"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-10.jpg" loading="lazy" alt="Slide 10"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-11.jpg" loading="lazy" alt="Slide 11"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-12.jpg" loading="lazy" alt="Slide 12"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-13.jpg" loading="lazy" alt="Slide 13"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-14.jpg" loading="lazy" alt="Slide 14"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-15.jpg" loading="lazy" alt="Slide 15"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-16.jpg" loading="lazy" alt="Slide 16"><img class="ba-slide-img" src="/pdfs/slides/airbnb/s-17.jpg" loading="lazy" alt="Slide 17"></div></div>
       <div class="ba-pdf-hint">&#8596; &thinsp; swipe for slides &nbsp;·&nbsp; 17 slides</div>
 
@@ -1457,6 +1381,7 @@ export const v25Html: Record<string, string> = {
 
     <!-- RIGHT: PDF + KPI + Impact + Tags -->
     <div class="ba-right">
+      <button type="button" class="nc-doc-btn" aria-haspopup="dialog" data-preview="ev" data-pages="19" data-pdf="EV_Charging_Presentation.pdf" data-title="Project Presentation">Open presentation</button>
       <div class="ba-pdf-frame"><div class="ba-slide-scroll"><img class="ba-slide-img" src="/pdfs/slides/ev/s-01.jpg" loading="eager" alt="Slide 1"><img class="ba-slide-img" src="/pdfs/slides/ev/s-02.jpg" loading="lazy" alt="Slide 2"><img class="ba-slide-img" src="/pdfs/slides/ev/s-03.jpg" loading="lazy" alt="Slide 3"><img class="ba-slide-img" src="/pdfs/slides/ev/s-04.jpg" loading="lazy" alt="Slide 4"><img class="ba-slide-img" src="/pdfs/slides/ev/s-05.jpg" loading="lazy" alt="Slide 5"><img class="ba-slide-img" src="/pdfs/slides/ev/s-06.jpg" loading="lazy" alt="Slide 6"><img class="ba-slide-img" src="/pdfs/slides/ev/s-07.jpg" loading="lazy" alt="Slide 7"><img class="ba-slide-img" src="/pdfs/slides/ev/s-08.jpg" loading="lazy" alt="Slide 8"><img class="ba-slide-img" src="/pdfs/slides/ev/s-09.jpg" loading="lazy" alt="Slide 9"><img class="ba-slide-img" src="/pdfs/slides/ev/s-10.jpg" loading="lazy" alt="Slide 10"><img class="ba-slide-img" src="/pdfs/slides/ev/s-11.jpg" loading="lazy" alt="Slide 11"><img class="ba-slide-img" src="/pdfs/slides/ev/s-12.jpg" loading="lazy" alt="Slide 12"><img class="ba-slide-img" src="/pdfs/slides/ev/s-13.jpg" loading="lazy" alt="Slide 13"><img class="ba-slide-img" src="/pdfs/slides/ev/s-14.jpg" loading="lazy" alt="Slide 14"><img class="ba-slide-img" src="/pdfs/slides/ev/s-15.jpg" loading="lazy" alt="Slide 15"><img class="ba-slide-img" src="/pdfs/slides/ev/s-16.jpg" loading="lazy" alt="Slide 16"><img class="ba-slide-img" src="/pdfs/slides/ev/s-17.jpg" loading="lazy" alt="Slide 17"><img class="ba-slide-img" src="/pdfs/slides/ev/s-18.jpg" loading="lazy" alt="Slide 18"><img class="ba-slide-img" src="/pdfs/slides/ev/s-19.jpg" loading="lazy" alt="Slide 19"></div></div>
       <div class="ba-pdf-hint">&#8596; &thinsp; swipe for slides &nbsp;·&nbsp; 19 slides</div>
 
@@ -1672,6 +1597,7 @@ export const v25Html: Record<string, string> = {
 
     <!-- RIGHT: PDF + KPI + Tags -->
     <div class="ba-right">
+      <button type="button" class="nc-doc-btn" aria-haspopup="dialog" data-preview="aisales" data-pages="6" data-pdf="AI_Sales_Presentation.pdf" data-title="Project Presentation">Open presentation</button>
       <div class="ba-pdf-frame"><div class="ba-slide-scroll"><img class="ba-slide-img" src="/pdfs/slides/aisales/s-01.jpg" loading="eager" alt="Slide 1"><img class="ba-slide-img" src="/pdfs/slides/aisales/s-02.jpg" loading="lazy" alt="Slide 2"><img class="ba-slide-img" src="/pdfs/slides/aisales/s-03.jpg" loading="lazy" alt="Slide 3"><img class="ba-slide-img" src="/pdfs/slides/aisales/s-04.jpg" loading="lazy" alt="Slide 4"><img class="ba-slide-img" src="/pdfs/slides/aisales/s-05.jpg" loading="lazy" alt="Slide 5"><img class="ba-slide-img" src="/pdfs/slides/aisales/s-06.jpg" loading="lazy" alt="Slide 6"></div></div>
       <div class="ba-pdf-hint">&#8596; swipe for slides · AI Sales Proposal</div>
 
@@ -1989,6 +1915,7 @@ export const v25Html: Record<string, string> = {
 
     <!-- RIGHT: PDF + KPI + Impact + Tags -->
     <div class="ba-right">
+      <button type="button" class="nc-doc-btn" aria-haspopup="dialog" data-preview="gt" data-pages="16" data-pdf="GT_Presentation.pdf" data-title="Project Presentation">Open presentation</button>
       <div class="ba-pdf-frame"><div class="ba-slide-scroll"><img class="ba-slide-img" src="/pdfs/slides/gt/s-01.jpg" loading="eager" alt="Slide 1"><img class="ba-slide-img" src="/pdfs/slides/gt/s-02.jpg" loading="lazy" alt="Slide 2"><img class="ba-slide-img" src="/pdfs/slides/gt/s-03.jpg" loading="lazy" alt="Slide 3"><img class="ba-slide-img" src="/pdfs/slides/gt/s-04.jpg" loading="lazy" alt="Slide 4"><img class="ba-slide-img" src="/pdfs/slides/gt/s-05.jpg" loading="lazy" alt="Slide 5"><img class="ba-slide-img" src="/pdfs/slides/gt/s-06.jpg" loading="lazy" alt="Slide 6"><img class="ba-slide-img" src="/pdfs/slides/gt/s-07.jpg" loading="lazy" alt="Slide 7"><img class="ba-slide-img" src="/pdfs/slides/gt/s-08.jpg" loading="lazy" alt="Slide 8"><img class="ba-slide-img" src="/pdfs/slides/gt/s-09.jpg" loading="lazy" alt="Slide 9"><img class="ba-slide-img" src="/pdfs/slides/gt/s-10.jpg" loading="lazy" alt="Slide 10"><img class="ba-slide-img" src="/pdfs/slides/gt/s-11.jpg" loading="lazy" alt="Slide 11"><img class="ba-slide-img" src="/pdfs/slides/gt/s-12.jpg" loading="lazy" alt="Slide 12"><img class="ba-slide-img" src="/pdfs/slides/gt/s-13.jpg" loading="lazy" alt="Slide 13"><img class="ba-slide-img" src="/pdfs/slides/gt/s-14.jpg" loading="lazy" alt="Slide 14"><img class="ba-slide-img" src="/pdfs/slides/gt/s-15.jpg" loading="lazy" alt="Slide 15"><img class="ba-slide-img" src="/pdfs/slides/gt/s-16.jpg" loading="lazy" alt="Slide 16"></div></div>
       <div class="ba-pdf-hint">&#8596; swipe for slides · From Spikes to Signals</div>
 
@@ -2275,6 +2202,7 @@ export const v25Html: Record<string, string> = {
 
     <!-- RIGHT: PDF + KPI + Impact + Tableau + Recommendations + Tags -->
     <div class="ba-right">
+      <button type="button" class="nc-doc-btn" aria-haspopup="dialog" data-preview="mbta-headway" data-pages="14" data-pdf="MBTA_Headway_Presentation.pdf" data-title="Project Presentation">Open presentation</button>
       <div class="ba-pdf-frame"><div class="ba-slide-scroll"><img class="ba-slide-img" src="/pdfs/slides/mbta-headway/s-01.jpg" loading="eager" alt="Slide 1"><img class="ba-slide-img" src="/pdfs/slides/mbta-headway/s-02.jpg" loading="lazy" alt="Slide 2"><img class="ba-slide-img" src="/pdfs/slides/mbta-headway/s-03.jpg" loading="lazy" alt="Slide 3"><img class="ba-slide-img" src="/pdfs/slides/mbta-headway/s-04.jpg" loading="lazy" alt="Slide 4"><img class="ba-slide-img" src="/pdfs/slides/mbta-headway/s-05.jpg" loading="lazy" alt="Slide 5"><img class="ba-slide-img" src="/pdfs/slides/mbta-headway/s-06.jpg" loading="lazy" alt="Slide 6"><img class="ba-slide-img" src="/pdfs/slides/mbta-headway/s-07.jpg" loading="lazy" alt="Slide 7"><img class="ba-slide-img" src="/pdfs/slides/mbta-headway/s-08.jpg" loading="lazy" alt="Slide 8"><img class="ba-slide-img" src="/pdfs/slides/mbta-headway/s-09.jpg" loading="lazy" alt="Slide 9"><img class="ba-slide-img" src="/pdfs/slides/mbta-headway/s-10.jpg" loading="lazy" alt="Slide 10"><img class="ba-slide-img" src="/pdfs/slides/mbta-headway/s-11.jpg" loading="lazy" alt="Slide 11"><img class="ba-slide-img" src="/pdfs/slides/mbta-headway/s-12.jpg" loading="lazy" alt="Slide 12"><img class="ba-slide-img" src="/pdfs/slides/mbta-headway/s-13.jpg" loading="lazy" alt="Slide 13"><img class="ba-slide-img" src="/pdfs/slides/mbta-headway/s-14.jpg" loading="lazy" alt="Slide 14"></div></div>
       <div class="ba-pdf-hint">&#8596; swipe for slides · Headway: Analyzing MBTA Consistency</div>
 
@@ -2635,6 +2563,7 @@ export const v25Html: Record<string, string> = {
 
     <!-- RIGHT: PDF + KPI + Impact + Tags -->
     <div class="ba-right">
+      <button type="button" class="nc-doc-btn" aria-haspopup="dialog" data-preview="banco" data-pages="23" data-pdf="Banco_Presentation.pdf" data-title="Project Presentation">Open presentation</button>
       <div class="ba-pdf-frame"><div class="ba-slide-scroll"><img class="ba-slide-img" src="/pdfs/slides/banco/s-01.jpg" loading="eager" alt="Slide 1"><img class="ba-slide-img" src="/pdfs/slides/banco/s-02.jpg" loading="lazy" alt="Slide 2"><img class="ba-slide-img" src="/pdfs/slides/banco/s-03.jpg" loading="lazy" alt="Slide 3"><img class="ba-slide-img" src="/pdfs/slides/banco/s-04.jpg" loading="lazy" alt="Slide 4"><img class="ba-slide-img" src="/pdfs/slides/banco/s-05.jpg" loading="lazy" alt="Slide 5"><img class="ba-slide-img" src="/pdfs/slides/banco/s-06.jpg" loading="lazy" alt="Slide 6"><img class="ba-slide-img" src="/pdfs/slides/banco/s-07.jpg" loading="lazy" alt="Slide 7"><img class="ba-slide-img" src="/pdfs/slides/banco/s-08.jpg" loading="lazy" alt="Slide 8"><img class="ba-slide-img" src="/pdfs/slides/banco/s-09.jpg" loading="lazy" alt="Slide 9"><img class="ba-slide-img" src="/pdfs/slides/banco/s-10.jpg" loading="lazy" alt="Slide 10"><img class="ba-slide-img" src="/pdfs/slides/banco/s-11.jpg" loading="lazy" alt="Slide 11"><img class="ba-slide-img" src="/pdfs/slides/banco/s-12.jpg" loading="lazy" alt="Slide 12"><img class="ba-slide-img" src="/pdfs/slides/banco/s-13.jpg" loading="lazy" alt="Slide 13"><img class="ba-slide-img" src="/pdfs/slides/banco/s-14.jpg" loading="lazy" alt="Slide 14"><img class="ba-slide-img" src="/pdfs/slides/banco/s-15.jpg" loading="lazy" alt="Slide 15"><img class="ba-slide-img" src="/pdfs/slides/banco/s-16.jpg" loading="lazy" alt="Slide 16"><img class="ba-slide-img" src="/pdfs/slides/banco/s-17.jpg" loading="lazy" alt="Slide 17"><img class="ba-slide-img" src="/pdfs/slides/banco/s-18.jpg" loading="lazy" alt="Slide 18"><img class="ba-slide-img" src="/pdfs/slides/banco/s-19.jpg" loading="lazy" alt="Slide 19"><img class="ba-slide-img" src="/pdfs/slides/banco/s-20.jpg" loading="lazy" alt="Slide 20"><img class="ba-slide-img" src="/pdfs/slides/banco/s-21.jpg" loading="lazy" alt="Slide 21"><img class="ba-slide-img" src="/pdfs/slides/banco/s-22.jpg" loading="lazy" alt="Slide 22"><img class="ba-slide-img" src="/pdfs/slides/banco/s-23.jpg" loading="lazy" alt="Slide 23"></div></div>
       <div class="ba-pdf-hint">&#8596; swipe for slides · Customer-Centric Bank Marketing Strategies · Team 11</div>
 
@@ -2878,6 +2807,7 @@ export const v25Html: Record<string, string> = {
 
     <!-- RIGHT: PDF + KPI + Impact + GTM Phases + Deliverables + Tags -->
     <div class="ba-right">
+      <button type="button" class="nc-doc-btn" aria-haspopup="dialog" data-preview="clarkschool" data-pages="15" data-pdf="ClarkSchool_Presentation.pdf" data-title="Project Presentation">Open presentation</button>
       <div class="ba-pdf-frame"><div class="ba-slide-scroll"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-01.jpg" loading="eager" alt="Slide 1"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-02.jpg" loading="lazy" alt="Slide 2"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-03.jpg" loading="lazy" alt="Slide 3"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-04.jpg" loading="lazy" alt="Slide 4"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-05.jpg" loading="lazy" alt="Slide 5"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-06.jpg" loading="lazy" alt="Slide 6"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-07.jpg" loading="lazy" alt="Slide 7"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-08.jpg" loading="lazy" alt="Slide 8"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-09.jpg" loading="lazy" alt="Slide 9"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-10.jpg" loading="lazy" alt="Slide 10"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-11.jpg" loading="lazy" alt="Slide 11"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-12.jpg" loading="lazy" alt="Slide 12"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-13.jpg" loading="lazy" alt="Slide 13"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-14.jpg" loading="lazy" alt="Slide 14"><img class="ba-slide-img" src="/pdfs/slides/clarkschool/s-15.jpg" loading="lazy" alt="Slide 15"></div></div>
       <div class="ba-pdf-hint">&#8596; swipe for slides · CLARK ANYWHERE · Link Day 2026 · 15 slides</div>
 

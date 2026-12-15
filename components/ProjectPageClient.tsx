@@ -3,6 +3,7 @@ import { useState, useRef } from 'react'
 import Link from 'next/link'
 import { Project } from '@/data/projects'
 import { v25Html } from '@/data/v25Html'
+import DocumentPreview from '@/components/DocumentPreview'
 import V25Section from '@/components/V25Section'
 import { BoldText } from '@/lib/highlight'
 
@@ -88,6 +89,7 @@ function SectionLabel({ icon, label, color = 'var(--glass-low)' }: { icon: React
 // leaving the slide cropped with no reliable way to reach other pages — images
 // sidestep that entirely and work identically on every device.
 function SlideViewer({ images, pdfUrl }: { images: string[]; pdfUrl?: string }) {
+  const [previewOpen, setPreviewOpen] = useState(false)
   const [page, setPage] = useState(1)
   const scrollerRef = useRef<HTMLDivElement>(null)
 
@@ -138,8 +140,14 @@ function SlideViewer({ images, pdfUrl }: { images: string[]; pdfUrl?: string }) 
         <span style={{ fontFamily: 'var(--font-mono, monospace)', fontSize: '10px', color: 'var(--glass-low)' }}>Swipe or use arrows to navigate</span>
         <span style={{ fontFamily: 'var(--font-mono, monospace)', fontSize: '10px', color: 'var(--glass-low)' }}>Slide {page} / {images.length}</span>
       </div>
+      <button type="button" aria-haspopup="dialog" onClick={() => setPreviewOpen(true)} style={{ color: 'var(--accent)', marginTop: 8 }}>
+        Open presentation
+      </button>
+      {previewOpen && (
+        <DocumentPreview title="Project Presentation" images={images} pdfUrl={pdfUrl} onClose={() => setPreviewOpen(false)} />
+      )}
       {pdfUrl && (
-        <a href={pdfUrl} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', marginTop: '6px', fontFamily: 'var(--font-mono, monospace)', fontSize: '10px', color: 'var(--accent)', textDecoration: 'none' }}>
+        <a href={pdfUrl} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', marginTop: '6px', marginLeft: '12px', fontFamily: 'var(--font-mono, monospace)', fontSize: '10px', color: 'var(--accent)', textDecoration: 'none' }}>
           Open full PDF &#8599;
         </a>
       )}

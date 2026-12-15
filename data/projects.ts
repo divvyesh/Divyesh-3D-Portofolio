@@ -115,12 +115,12 @@ export const projects: Project[] = [
       { num: '04', title: 'Price Elasticity Repricing', desc: 'Deploy OLS elasticity findings into dynamic pricing tiers for bulk flower  -  highest-leverage revenue lever identified.' }
     ],
     deckButtons: [
-      { label: 'Main Deck (25 slides)', url: '/pdfs/Newdia_25.pdf' },
+      { label: 'Main Slide Deck', url: '/pdfs/Newdia_25.pdf' },
       { label: 'Final Presentation', url: '/pdfs/Newdia_Final_Presentation.pdf' },
-      { label: 'Full Presentation', url: '/pdfs/Newdia_Presentation.pdf' },
+      { label: 'Client Presentation', url: '/pdfs/Newdia_Presentation.pdf' },
       { label: 'Initial Analysis', url: '/pdfs/Newdia_Initial_Analysis.pdf' },
       { label: 'Strategy Framework', url: '/pdfs/Newdia_Strategy_Framework.pdf' },
-      { label: 'Customer Segmentation', url: '/pdfs/Newdia_Client_Data_Summary.pdf' },
+      { label: 'Client Data Summary', url: '/pdfs/Newdia_Client_Data_Summary.pdf' },
       { label: 'Qualtrics Survey', url: '/pdfs/Newdia_Qualtrics_Survey.pdf' },
       { label: 'Interview Transcripts', url: '/pdfs/Newdia_Interview_Transcripts.pdf' },
       { label: 'Observation Research', url: '/pdfs/Newdia_Observation_Research.pdf' },
