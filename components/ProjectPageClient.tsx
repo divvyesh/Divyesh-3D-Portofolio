@@ -238,6 +238,21 @@ function PageShell({
   )
 }
 
+const customOverviewSlides: Record<string, { heading: string; text: string; detail?: string }[]> = {
+  'count-on-me': [
+    { heading: 'Count On Me', text: 'Performance marketing and analytics for client accounts' },
+    { heading: 'Challenge', text: 'Clients needed a clear view of how their campaigns contributed to conversions across channels.' },
+    { heading: 'Approach', text: 'Built GA4, CRM, and multi-touch attribution setups. Analyzed reviews and social data to inform audience targeting and ad creative.', detail: 'GA4 · CRM · Multi-touch attribution · NLP' },
+    { heading: 'Project Deliverable', text: 'Client-specific attribution and reporting that supported campaign and budget decisions.' },
+  ],
+  sumedha: [
+    { heading: 'Sumedha IT', text: 'Cross-channel ad spend analysis and optimization' },
+    { heading: 'Challenge', text: 'Advertising performance data was spread across platforms, making cross-channel comparisons difficult.' },
+    { heading: 'Approach', text: 'Unified platform data in SQL and built Tableau dashboards by campaign, channel, creative, and audience.', detail: 'SQL · Tableau · Cross-channel attribution' },
+    { heading: 'Project Deliverable', text: 'A reporting pipeline that identified underperforming segments and opportunities to improve landing pages.' },
+  ],
+}
+
 function ProjectOverview({ project }: { project: Project }) {
   const [overviewOpen, setOverviewOpen] = useState(false)
 
@@ -254,7 +269,7 @@ function ProjectOverview({ project }: { project: Project }) {
       {overviewOpen && (
         <DocumentPreview
           title={project.brand + ' · Project Overview'}
-          slides={[
+          slides={customOverviewSlides[project.slug] ?? [
             { heading: project.brand, text: project.outcomeTitle, detail: project.year },
             { heading: 'Challenge', text: project.problem },
             { heading: 'Approach', text: project.whatIDid, detail: project.stack.join(' · ') },
