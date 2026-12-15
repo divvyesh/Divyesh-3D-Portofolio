@@ -238,8 +238,36 @@ function PageShell({
   )
 }
 
-export default function ProjectPageClient({ project, prev, next }: { project: Project; prev: Project | null; next: Project | null }) {
+function ProjectOverview({ project }: { project: Project }) {
   const [overviewOpen, setOverviewOpen] = useState(false)
+
+  return (
+    <div style={{ marginBottom: '14px' }}>
+      <button
+        type="button"
+        className="btn btn-primary"
+        aria-haspopup="dialog"
+        onClick={() => setOverviewOpen(true)}
+      >
+        Open presentation
+      </button>
+      {overviewOpen && (
+        <DocumentPreview
+          title={project.brand + ' · Project Overview'}
+          slides={[
+            { heading: project.brand, text: project.outcomeTitle, detail: project.year },
+            { heading: 'Challenge', text: project.problem },
+            { heading: 'Approach', text: project.whatIDid, detail: project.stack.join(' · ') },
+            { heading: project.honesty === 'PROJECTED' && project.tag !== 'tool' ? 'Proposed Outcome' : 'Project Deliverable', text: project.result },
+          ]}
+          onClose={() => setOverviewOpen(false)}
+        />
+      )}
+    </div>
+  )
+}
+
+export default function ProjectPageClient({ project, prev, next }: { project: Project; prev: Project | null; next: Project | null }) {
   const html = v25Html[project.slug]
 
   // ── V25 layout: render extracted HTML with scoped CSS ──────────────
@@ -247,6 +275,11 @@ export default function ProjectPageClient({ project, prev, next }: { project: Pr
     return (
       <PageShell project={project} prev={prev} next={next} fullBleed>
         <V25Section html={html} />
+        {!html.includes('data-preview=') && (
+          <div className="pp-pad" style={{ maxWidth: '1400px', margin: '0 auto', padding: '16px 40px' }}>
+            <ProjectOverview project={project} />
+          </div>
+        )}
       </PageShell>
     )
   }
@@ -403,30 +436,7 @@ export default function ProjectPageClient({ project, prev, next }: { project: Pr
         </div>
       </div>
 
-      {!project.slideImages && (
-        <div style={{ marginBottom: '14px' }}>
-          <button
-            type="button"
-            className="btn btn-primary"
-            aria-haspopup="dialog"
-            onClick={() => setOverviewOpen(true)}
-          >
-            Open presentation
-          </button>
-          {overviewOpen && (
-            <DocumentPreview
-              title={project.brand + ' · Project Overview'}
-              slides={[
-                { heading: project.brand, text: project.outcomeTitle, detail: project.year },
-                { heading: 'Challenge', text: project.problem },
-                { heading: 'Approach', text: project.whatIDid, detail: project.stack.join(' · ') },
-                { heading: project.honesty === 'PROJECTED' && project.tag !== 'tool' ? 'Proposed Outcome' : 'Project Deliverable', text: project.result },
-              ]}
-              onClose={() => setOverviewOpen(false)}
-            />
-          )}
-        </div>
-      )}
+      {!project.slideImages && <ProjectOverview project={project} />}
 
       {/* Content — slides/live app pinned to the right, like the v25 project breakdowns (Newdia, British Airways, Airbnb) */}
       {(project.slideImages || project.embedUrl) ? (
